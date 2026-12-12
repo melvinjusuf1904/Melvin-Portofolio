@@ -10,31 +10,31 @@ export const ORGANIZATION_ROSTER = [
   {
     org: "BINUS Finance Club",
     period: "Aug 2026 – Present",
-    role: "Member",
+    role: "member",
     logo: "/images/bnfc.jpg",
   },
   {
     org: "BINUS Blockchain and Crypto Club",
     period: "Aug 2026 – Present",
-    role: "Member",
+    role: "associate",
     logo: "/images/bbcc.png",
   },
   {
     org: "Nippon Club - Binus University",
     period: "Sep 2025 – Feb 2026",
-    role: "Member",
+    role: "member",
     logo: "/images/nippon.jpeg",
   },
   {
     org: "Volley - Binus University",
     period: "Sep 2025 – Feb 2026",
-    role: "Member",
+    role: "member",
     logo: "/images/volley.png",
   },
   {
     org: "Badminton - Binus University",
     period: "Sep 2025 – Feb 2026",
-    role: "Member",
+    role: "member",
     logo: "/images/badminton.png",
   },
   // Tambahkan organisasi baru di sini

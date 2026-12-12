@@ -10,7 +10,7 @@ import LazyImage from '../components/LazyImage';
 // and general membership a teal gradient — every icon stays vivid, none go flat/grey.
 function getRoleMeta(role) {
   const r = (role || '').toLowerCase();
-  if (/chair|head|president|founder|ketua/.test(r)) {
+  if (/chair|head|president|founder|associate|ketua/.test(r)) {
     return {
       Icon: Crown,
       iconColor: '#241A05',
@@ -21,7 +21,7 @@ function getRoleMeta(role) {
       badgeBorder: 'rgba(245, 158, 11, 0.35)'
     };
   }
-  if (/lead|coordinator|manager|committee|activist/.test(r)) {
+  if (/lead|coordinator|manager|committee|activist|member/.test(r)) {
     return {
       Icon: Star,
       iconColor: '#FFFFFF',
