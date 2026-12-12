@@ -7,17 +7,17 @@
 // lalu isi logo: "/images/nama-file.png"). Kalau `logo` tidak diisi, otomatis pakai ikon default.
 
 export const ORGANIZATION_ROSTER = [
-  {
-    org: "BINUS Finance Club",
-    period: "Aug 2026 – Present",
-    role: "member",
-    logo: "/images/bnfc.jpg",
-  },
-  {
+    {
     org: "BINUS Blockchain and Crypto Club",
     period: "Aug 2026 – Present",
     role: "associate",
     logo: "/images/bbcc.png",
+  },
+  {
+    org: "BINUS Finance Club",
+    period: "Aug 2026 – Present",
+    role: "Member",
+    logo: "/images/bnfc.jpg",
   },
   {
     org: "Nippon Club - Binus University",
